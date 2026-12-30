@@ -4,7 +4,7 @@ merge_protections_settings:
 merge_protections:
   - name: require-review-and-ci
     if:
-      - base = main
+      - base ~= ^(main|production)$
     success_conditions:
       - "#approved-reviews-by >= 1"
       - check-success = ci
